@@ -1,0 +1,30 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: rgb(2, 104, 48);
+}
+
+.uno {
+    height: 200px;
+    background-color:  rgb(0, 255, 106);
+    border: 3px solid white;
+}
+
+.dos {
+    height: 200px;
+    background-color: rgb(0, 255, 106);
+}
+
+.tres {
+    height: 200px;
+    background-color: red;
+}
+.caja1 {
+    height: 700px;
+    background-color: rgb(28, 175, 53);
+    border: 3px solid white;
+}
